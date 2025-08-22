@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Voice Keyboard</string>
+    <string name="record_button">Hold to Speak</string>
+    <string name="processing">Processing...</string>
+    <string name="ime_name">IME</string>
+    <string name="inserted_success">Transcription inserted</string>
+    <string name="error_occurred">Something went wrong</string>
+</resources>
